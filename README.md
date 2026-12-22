@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- Bioinformatics student at Freie Universitaet Berlin
+- B.Sc. Bioinformatics student at Freie Universitaet Berlin
 - I'm currently working on: Completing Leetcode 75
 
 <!--
